@@ -1,9 +1,9 @@
-# MarkQ Releases & Downloads
+# MarkQ
 
-Official binary distribution repository for **MarkQ** — The High-Performance macOS Markdown Editor.
+Official downloads for **MarkQ**, the Markdown editor for Mac, Windows and Linux.
 
 - **Website**: [https://markq.app](https://markq.app)
 - **Support**: support@markq.app
 
 ### Downloads
-Download the latest notarized release from the [Releases](https://github.com/darrelcox/markq-releases/releases) page.
+Get the latest version from the [Releases](https://github.com/nortced/markq-releases/releases) page, or from [markq.app](https://markq.app).
